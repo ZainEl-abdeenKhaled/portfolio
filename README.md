@@ -1,5 +1,7 @@
 # Zain Elabedeen Khaled — portfolio
 
+Live: https://zainel-abdeenkhaled.github.io/portfolio/
+
 A single-page portfolio for a frontend developer, built with React and Vite. Dark by default,
 with a light theme one click away.
 
