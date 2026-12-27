@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zain Elabedeen Khaled — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Zain Elabedeen Khaled is an entry-level web designer and frontend developer in Tanta, Egypt, building responsive interfaces with HTML, CSS, JavaScript and React."
+    />
+    <meta name="author" content="Zain Elabedeen Khaled" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Zain Elabedeen Khaled — Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Entry-level web designer and frontend developer in Tanta, Egypt. Responsive interfaces in HTML, CSS, JavaScript and React."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="preload"
+      href="/fonts/inter-tight-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/instrument-serif-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <script>
+      // Set the theme before first paint so the page never flashes.
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark'
+        } catch (e) {}
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Zain Elabedeen Khaled",
+        "jobTitle": "Frontend Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Tanta",
+          "addressRegion": "Gharbia",
+          "addressCountry": "EG"
+        },
+        "email": "mailto:zkhald340@gmail.com",
+        "telephone": "+201205569944",
+        "alumniOf": "Benha University",
+        "sameAs": [
+          "https://github.com/ZainEl-abdeenKhaled",
+          "https://www.linkedin.com/in/zain-el-abedeen-khaled-39ba46326"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
