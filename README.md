@@ -1,8 +1,8 @@
 # Zain Elabedeen Khaled — portfolio
 
-Live: https://portfolio-zain-elabedeen.vercel.app/
+Live: https://zainel-abdeenkhaled.github.io/portfolio/
 
-Mirror: https://zainel-abdeenkhaled.github.io/portfolio/
+Alternate deployment: https://portfolio-zain-elabedeen.vercel.app/
 
 A single-page portfolio for a frontend developer, built with React and Vite. Dark by default,
 with a light theme one click away.
