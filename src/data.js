@@ -8,7 +8,7 @@ export const profile = {
   phoneHref: 'tel:+201205569944',
   github: 'https://github.com/ZainEl-abdeenKhaled',
   githubHandle: 'ZainEl-abdeenKhaled',
-  linkedin: 'https://www.linkedin.com/in/zain-el-abedeen-khaled-39ba46326',
+  linkedin: 'https://www.linkedin.com/in/zain-elabedeen-khaled',
   cv: 'zainelabedeen-khaled-cv.pdf',
 }
 

@@ -5,7 +5,7 @@ import SectionHead from './SectionHead.jsx'
 
 const rows = [
   { label: 'Phone', value: profile.phone, href: profile.phoneHref },
-  { label: 'LinkedIn', value: 'in/zain-el-abedeen-khaled', href: profile.linkedin },
+  { label: 'LinkedIn', value: 'in/zain-elabedeen-khaled', href: profile.linkedin },
   { label: 'GitHub', value: profile.githubHandle, href: profile.github },
   { label: 'CV', value: 'Download the PDF', href: profile.cv },
 ]
